@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.blender-venv/
+*.blend
+*.blend1
+__pycache__/
+*.pyc
+.DS_Store
+*.local
+.vite/
