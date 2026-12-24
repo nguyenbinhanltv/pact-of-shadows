@@ -1,0 +1,181 @@
+{
+  "generator": "scripts/blender/build_assets.py",
+  "blender": "Blender 5.3.1 (bpy module)",
+  "sourceHash": "2b495aaa41503a5e",
+  "units": "metres, +Y up, characters face +Z",
+  "assets": {
+    "hunter": {
+      "id": "hunter",
+      "file": "hunter.glb",
+      "height": 1.75,
+      "bounds": {
+        "min": [
+          -0.323,
+          0,
+          -0.407
+        ],
+        "max": [
+          0.325,
+          1.772,
+          1.098
+        ]
+      },
+      "triangles": 23318,
+      "bones": 47,
+      "sockets": [
+        "socket_weapon_grip",
+        "socket_core_palm",
+        "socket_back_aura",
+        "socket_chest",
+        "socket_weapon_base",
+        "socket_weapon_tip"
+      ],
+      "bytes": 1227056
+    },
+    "echo_archetypes": {
+      "id": "echo_archetypes",
+      "file": "echo_archetypes.glb",
+      "archetypes": {
+        "wraith_blade": {
+          "height": 1.994,
+          "bounds": {
+            "min": [
+              -0.304,
+              0.1,
+              -0.421
+            ],
+            "max": [
+              0.304,
+              2.094,
+              1.621
+            ]
+          },
+          "triangles": 11496,
+          "bones": 35,
+          "sockets": [
+            "pivot_weapon",
+            "pivot_weapon_tip",
+            "pivot_telegraph",
+            "pivot_core",
+            "pivot_head"
+          ]
+        },
+        "void_lancer": {
+          "height": 2.476,
+          "bounds": {
+            "min": [
+              -0.5,
+              0.005,
+              -1.22
+            ],
+            "max": [
+              0.5,
+              2.481,
+              1.85
+            ]
+          },
+          "triangles": 8170,
+          "bones": 32,
+          "sockets": [
+            "pivot_weapon",
+            "pivot_weapon_tip",
+            "pivot_telegraph",
+            "pivot_core",
+            "pivot_head"
+          ]
+        },
+        "cinder_hound": {
+          "height": 1.776,
+          "bounds": {
+            "min": [
+              -0.298,
+              0.004,
+              -1.227
+            ],
+            "max": [
+              0.298,
+              1.78,
+              1.026
+            ]
+          },
+          "triangles": 7904,
+          "bones": 23,
+          "sockets": [
+            "pivot_weapon",
+            "pivot_weapon_tip",
+            "pivot_telegraph",
+            "pivot_core",
+            "pivot_head"
+          ]
+        },
+        "tide_warden": {
+          "height": 2.633,
+          "bounds": {
+            "min": [
+              -0.686,
+              0.004,
+              -0.54
+            ],
+            "max": [
+              0.881,
+              2.637,
+              1.62
+            ]
+          },
+          "triangles": 9844,
+          "bones": 30,
+          "sockets": [
+            "pivot_weapon",
+            "pivot_weapon_tip",
+            "pivot_telegraph",
+            "pivot_core",
+            "pivot_head"
+          ]
+        },
+        "ruin_sovereign": {
+          "height": 4.423,
+          "bounds": {
+            "min": [
+              -1.351,
+              0.016,
+              -0.74
+            ],
+            "max": [
+              1.18,
+              4.439,
+              3
+            ]
+          },
+          "triangles": 12334,
+          "bones": 42,
+          "sockets": [
+            "pivot_weapon",
+            "pivot_weapon_tip",
+            "pivot_telegraph",
+            "pivot_core",
+            "pivot_head"
+          ]
+        }
+      },
+      "triangles": 49748,
+      "bytes": 3133044
+    },
+    "tower_arena": {
+      "id": "tower_arena",
+      "file": "tower_arena.glb",
+      "triangles": 21042,
+      "playRadius": 13.5,
+      "floorRadius": 17,
+      "nodes": [
+        "arena_far",
+        "arena_floor",
+        "arena_ruins",
+        "arena_trim",
+        "fog_plane_low",
+        "fog_plane_ring"
+      ],
+      "crystals": 30,
+      "bytes": 1668412
+    }
+  }
+}
