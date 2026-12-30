@@ -75,3 +75,7 @@ __HOLLOW_PACT__.switchCamera('overhead') // follow, lock, cinematic, front
 ```
 
 `src/game/debug/snapshot.ts` lists the rest. The URL also accepts `?dpr=`, `?shadow=`, `?samples=`, `?adaptive=0` and `?seed=`.
+
+## Licence
+
+The source code is under the [Apache License 2.0](LICENSE). The models, pictures, sounds and texts of the game are not: all rights reserved. [NOTICE](NOTICE) has the terms of both.
